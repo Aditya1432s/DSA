@@ -102,6 +102,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0046-permutations](https://github.com/Aditya1432s/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Aditya1432s/DSA/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Aditya1432s/DSA/tree/master/0051-n-queens) |
+| [0056-merge-intervals](https://github.com/Aditya1432s/DSA/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/Aditya1432s/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Aditya1432s/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Aditya1432s/DSA/tree/master/0079-word-search) |
@@ -193,6 +194,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0016-3sum-closest](https://github.com/Aditya1432s/DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Aditya1432s/DSA/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/Aditya1432s/DSA/tree/master/0047-permutations-ii) |
+| [0056-merge-intervals](https://github.com/Aditya1432s/DSA/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/Aditya1432s/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Aditya1432s/DSA/tree/master/0268-missing-number) |
 | [1096-brace-expansion-ii](https://github.com/Aditya1432s/DSA/tree/master/1096-brace-expansion-ii) |
@@ -316,4 +318,8 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Aditya1432s/DSA/tree/master/0051-n-queens) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Aditya1432s/DSA/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
