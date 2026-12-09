@@ -186,6 +186,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Aditya1432s/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0148-sort-list](https://github.com/Aditya1432s/DSA/tree/master/0148-sort-list) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aditya1432s/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 ## Sorting
 |  |
@@ -195,6 +196,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0018-4sum](https://github.com/Aditya1432s/DSA/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/Aditya1432s/DSA/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/Aditya1432s/DSA/tree/master/0056-merge-intervals) |
+| [0148-sort-list](https://github.com/Aditya1432s/DSA/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/Aditya1432s/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Aditya1432s/DSA/tree/master/0268-missing-number) |
 | [1096-brace-expansion-ii](https://github.com/Aditya1432s/DSA/tree/master/1096-brace-expansion-ii) |
@@ -216,6 +218,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0018-4sum](https://github.com/Aditya1432s/DSA/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Aditya1432s/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aditya1432s/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0148-sort-list](https://github.com/Aditya1432s/DSA/tree/master/0148-sort-list) |
 | [0283-move-zeroes](https://github.com/Aditya1432s/DSA/tree/master/0283-move-zeroes) |
 | [0443-string-compression](https://github.com/Aditya1432s/DSA/tree/master/0443-string-compression) |
 ## Combinatorics
@@ -314,6 +317,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Aditya1432s/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Aditya1432s/DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0148-sort-list](https://github.com/Aditya1432s/DSA/tree/master/0148-sort-list) |
 ## Algorithm X
 |  |
 | ------- |
@@ -322,4 +326,8 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Aditya1432s/DSA/tree/master/0056-merge-intervals) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Aditya1432s/DSA/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
