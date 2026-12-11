@@ -10,6 +10,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0009-palindrome-number](https://github.com/Aditya1432s/DSA/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Aditya1432s/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Aditya1432s/DSA/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/Aditya1432s/DSA/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/Aditya1432s/DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Aditya1432s/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Aditya1432s/DSA/tree/master/0070-climbing-stairs) |
@@ -308,6 +309,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/Aditya1432s/DSA/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/Aditya1432s/DSA/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Aditya1432s/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Aditya1432s/DSA/tree/master/0090-subsets-ii) |
