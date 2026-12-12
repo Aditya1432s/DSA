@@ -57,6 +57,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0076-minimum-window-substring](https://github.com/Aditya1432s/DSA/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/Aditya1432s/DSA/tree/master/0079-word-search) |
 | [0205-isomorphic-strings](https://github.com/Aditya1432s/DSA/tree/master/0205-isomorphic-strings) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Aditya1432s/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/Aditya1432s/DSA/tree/master/0443-string-compression) |
 | [0796-rotate-string](https://github.com/Aditya1432s/DSA/tree/master/0796-rotate-string) |
 | [1096-brace-expansion-ii](https://github.com/Aditya1432s/DSA/tree/master/1096-brace-expansion-ii) |
@@ -221,6 +222,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aditya1432s/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0148-sort-list](https://github.com/Aditya1432s/DSA/tree/master/0148-sort-list) |
 | [0283-move-zeroes](https://github.com/Aditya1432s/DSA/tree/master/0283-move-zeroes) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Aditya1432s/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/Aditya1432s/DSA/tree/master/0443-string-compression) |
 ## Combinatorics
 |  |
