@@ -15,6 +15,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0069-sqrtx](https://github.com/Aditya1432s/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Aditya1432s/DSA/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/Aditya1432s/DSA/tree/master/0268-missing-number) |
+| [0282-expression-add-operators](https://github.com/Aditya1432s/DSA/tree/master/0282-expression-add-operators) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aditya1432s/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Aditya1432s/DSA/tree/master/0509-fibonacci-number) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Aditya1432s/DSA/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -63,6 +64,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0079-word-search](https://github.com/Aditya1432s/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Aditya1432s/DSA/tree/master/0131-palindrome-partitioning) |
 | [0205-isomorphic-strings](https://github.com/Aditya1432s/DSA/tree/master/0205-isomorphic-strings) |
+| [0282-expression-add-operators](https://github.com/Aditya1432s/DSA/tree/master/0282-expression-add-operators) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Aditya1432s/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/Aditya1432s/DSA/tree/master/0443-string-compression) |
 | [0796-rotate-string](https://github.com/Aditya1432s/DSA/tree/master/0796-rotate-string) |
@@ -275,6 +277,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0090-subsets-ii](https://github.com/Aditya1432s/DSA/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Aditya1432s/DSA/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Aditya1432s/DSA/tree/master/0216-combination-sum-iii) |
+| [0282-expression-add-operators](https://github.com/Aditya1432s/DSA/tree/master/0282-expression-add-operators) |
 | [1096-brace-expansion-ii](https://github.com/Aditya1432s/DSA/tree/master/1096-brace-expansion-ii) |
 ## Stack
 |  |
