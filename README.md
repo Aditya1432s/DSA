@@ -340,6 +340,7 @@ My Data Structures and Algorithms journey — C++ solutions, concepts, patterns,
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Aditya1432s/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Aditya1432s/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0148-sort-list](https://github.com/Aditya1432s/DSA/tree/master/0148-sort-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/Aditya1432s/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 ## Algorithm X
 |  |
 | ------- |
